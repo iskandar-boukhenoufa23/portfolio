@@ -38,9 +38,16 @@ export function Navbar() {
             {label}
           </Link>
         ))}
-        <a href={siteConfig.github} target="_blank" rel="noreferrer">
-          GitHub <ArrowUpRight size={14} />
-        </a>
+        {siteConfig.githubProfiles.map((profile) => (
+          <a
+            key={profile.url}
+            href={profile.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {profile.label} <ArrowUpRight size={14} />
+          </a>
+        ))}
       </nav>
       <button
         className="menu-button"

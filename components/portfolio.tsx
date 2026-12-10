@@ -53,9 +53,16 @@ export function HomePage() {
             </a>
           </div>
           <div className="social-links">
-            <a href={siteConfig.github} target="_blank" rel="noreferrer">
-              <ArrowUpRight size={16} /> GitHub
-            </a>
+            {siteConfig.githubProfiles.map((profile) => (
+              <a
+                key={profile.url}
+                href={profile.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <ArrowUpRight size={16} /> {profile.label}
+              </a>
+            ))}
             <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">
               <ArrowUpRight size={16} /> LinkedIn
             </a>
@@ -379,9 +386,17 @@ export function ContactPage() {
             <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">
               <ArrowUpRight size={17} /> LinkedIn <ArrowUpRight size={14} />
             </a>
-            <a href={siteConfig.github} target="_blank" rel="noreferrer">
-              <ArrowUpRight size={17} /> GitHub <ArrowUpRight size={14} />
-            </a>
+            {siteConfig.githubProfiles.map((profile) => (
+              <a
+                key={profile.url}
+                href={profile.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <ArrowUpRight size={17} /> {profile.label}{" "}
+                <ArrowUpRight size={14} />
+              </a>
+            ))}
             <span>
               <MapPin size={17} /> Based in Algeria · Working globally
             </span>
