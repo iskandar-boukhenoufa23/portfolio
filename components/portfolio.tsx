@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
   Check,
   Copy,
+  Download,
   Mail,
   MapPin,
   Send,
@@ -43,6 +44,13 @@ export function HomePage() {
             <Link className="button button-quiet" href="/contact">
               Contact me <ArrowUpRight size={17} />
             </Link>
+            <a
+              className="button button-quiet"
+              href="/iskandar_boukhenoufa%20(3).pdf"
+              download="Iskandar-Boukhenoufa-CV.pdf"
+            >
+              Download CV <Download size={17} />
+            </a>
           </div>
           <div className="social-links">
             <a href={siteConfig.github} target="_blank" rel="noreferrer">
